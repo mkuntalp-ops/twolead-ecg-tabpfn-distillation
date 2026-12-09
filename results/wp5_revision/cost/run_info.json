@@ -1,0 +1,24 @@
+{
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "script_sha256": "c56f54a34fc9ad165d72e76b6024f5acdb219e072302bb9c4ee6102a62b5c7b5",
+  "size_matched_params": {
+    "objective": "multi:softprob",
+    "num_class": 5,
+    "n_estimators": 135,
+    "learning_rate": 0.3,
+    "max_depth": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "eval_metric": "mlogloss",
+    "early_stopping_rounds": 50,
+    "n_jobs": 8
+  },
+  "mlp_stored_values": 15109,
+  "max_abs_refit_vs_stored_F1": 0.0
+}

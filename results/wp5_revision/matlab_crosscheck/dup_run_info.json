@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-07T21:21:24",
+  "matlab_version": "26.2.0.3433840 (R2026b) Update 1",
+  "script": "revizyon_v22/wp5/matlab_crosscheck/wp5_xcheck.m",
+  "script_sha256": "0720ef03ffdb89d17ebb9efe29775cf5fd2736d5d43abdfe3f0a0fc90806ae1a",
+  "prep_script_sha256": "2dee0be1b84962970e7060a09d06682ed8e5b5f994d0e5995d6ee6d9caae4de3",
+  "bootstrap_B": 2000,
+  "bootstrap_rng": "MATLAB twister, seed 2026 + partition seed (indices differ from numpy)",
+  "n_cohorts": 2,
+  "n_partitions": 6,
+  "runtime_s": 16.41106825,
+  "excl_dup_mode": true,
+  "python_inputs_sha256": {
+    "models_per_seed_csv": "021dd547c4fc3619d4cf7ba4f6f2d34193bd750a5dbff48623f6b43333cb1a09",
+    "contrasts_per_seed_csv": "fbf5bb4e94d3d77d731357359ca54fed05c84690ce44f7aca2e4d1dd5647be87",
+    "contrasts_summary_csv": "bee71399a4f9177007d66a2b4ea231d1f7021104f9a7d3558f56c55dd6dbfbf3",
+    "wp5_selected_csv": "4a85c5aaef1e025746144ba1582243a41719f934e62952f262ad5fe4b22bac09"
+  }
+}

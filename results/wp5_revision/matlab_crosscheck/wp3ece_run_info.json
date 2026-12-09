@@ -1,0 +1,9 @@
+{
+  "created": "2026-12-08T09:53:09",
+  "matlab_version": "26.2.0.3433840 (R2026b) Update 1",
+  "script_sha256": "1c92c3cade441ae48011f1db43fc84f7192befdce8a2a07d4156d06822aacefd",
+  "prep_script_sha256": "2dee0be1b84962970e7060a09d06682ed8e5b5f994d0e5995d6ee6d9caae4de3",
+  "python_metrics_per_seed_sha256": "a3d6dc7ab4ccaea5e911e0282e15896aa458c68ae4c5c245b040b08aa1fcf8b1",
+  "python_contrasts_per_seed_sha256": "37efc33a03d7e430675915355b0172d0dc8082f46aa7fdc40e5ff380049fcf69",
+  "runtime_s": 50.94599804166667
+}

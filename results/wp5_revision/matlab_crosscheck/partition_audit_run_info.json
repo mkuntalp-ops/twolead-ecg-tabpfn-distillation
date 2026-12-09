@@ -1,0 +1,15 @@
+{
+  "created": "2026-12-07T21:19:56",
+  "matlab_version": "26.2.0.3433840 (R2026b) Update 1",
+  "script": "revizyon_v22/wp5/matlab_crosscheck/wp5_partition_audit.m",
+  "script_sha256": "4741b6f25c47c26a6c83d04280c947bdd8354af19f4af15b33e407ae68900c8c",
+  "prep_script_sha256": "2dee0be1b84962970e7060a09d06682ed8e5b5f994d0e5995d6ee6d9caae4de3",
+  "n_checks": 959,
+  "n_failed": 27,
+  "runtime_s": 4.166564375,
+  "feature_csv_sha256": {
+    "ptbxl_54features_v2_csv": "b1d4eedb11e108b587d7239b5d96973118944718be6439e9f1b3d1f530e0453a",
+    "ptbxl_eligible_cohort_15160_features_v2_csv": "d0a66867c1d88e830a807931358ede04e3267e23e204f79e2acc7493c2ea3bbe",
+    "chapman_eligible_features_v2_csv": "053af88edbb14e6dbc039a889c9d83f6e0a77a682a7feefede3589af8c52500b"
+  }
+}

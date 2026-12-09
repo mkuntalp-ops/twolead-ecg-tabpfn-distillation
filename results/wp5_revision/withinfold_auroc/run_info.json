@@ -1,0 +1,20 @@
+{
+  "note": "post hoc within-fold macro AUROC; protocol 10_KAT_ICI_AUROC_PROTOKOLU.md",
+  "checks": {
+    "fast_vs_sklearn_max_abs": 2.842170943040401e-14,
+    "pooled_vs_wp3_stored_max_abs": 1.4210854715202004e-14,
+    "pooled_vs_ts_stored_max_abs": 1.4210854715202004e-14
+  },
+  "bootstrap": {
+    "B": 2000,
+    "seed": "2026 + partition seed"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "protocol_sha256": "c1c1d7fd59bc2df9e91d9c98218ad7225b888cab9212d7a8069ec6f4aac350a1",
+  "script_sha256": "bfe4cfa7625ab1e0fc608246976d544e38e9042f02d01c137a3b93bb88b18612"
+}

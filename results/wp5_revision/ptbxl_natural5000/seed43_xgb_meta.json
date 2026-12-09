@@ -1,0 +1,407 @@
+[
+ {
+  "fold": 1,
+  "what": "xgb_teacher",
+  "inner_best_iters": [
+   180,
+   164,
+   162
+  ],
+  "inner_oof_macro_f1_on_student_train": 0.6766371910185509,
+  "tabpfn_inner_oof_macro_f1_on_student_train": 0.7075631325455187
+ },
+ {
+  "fold": 1,
+  "arm": "xgb_H",
+  "best_iter": 224
+ },
+ {
+  "fold": 1,
+  "arm": "xgb_Hw",
+  "best_iter": 510
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d2_lr0.05",
+  "best_iter": 455
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d2_lr0.1",
+  "best_iter": 217
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d2_lr0.3",
+  "best_iter": 64
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d4_lr0.05",
+  "best_iter": 224
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d4_lr0.1",
+  "best_iter": 84
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d4_lr0.3",
+  "best_iter": 29
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d6_lr0.05",
+  "best_iter": 125
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d6_lr0.1",
+  "best_iter": 73
+ },
+ {
+  "fold": 1,
+  "arm": "xgbgrid_d6_lr0.3",
+  "best_iter": 16
+ },
+ {
+  "fold": 1,
+  "arm": "xgbsmall_H",
+  "best_iter": 31
+ },
+ {
+  "fold": 1,
+  "arm": "xgbsmall_S_e0.15",
+  "best_iter": 79
+ },
+ {
+  "fold": 1,
+  "arm": "xgbsmall_D_a0.50_T1",
+  "best_iter": 83
+ },
+ {
+  "fold": 2,
+  "what": "xgb_teacher",
+  "inner_best_iters": [
+   164,
+   158,
+   161
+  ],
+  "inner_oof_macro_f1_on_student_train": 0.6693535549458739,
+  "tabpfn_inner_oof_macro_f1_on_student_train": 0.6937171698657056
+ },
+ {
+  "fold": 2,
+  "arm": "xgb_H",
+  "best_iter": 176
+ },
+ {
+  "fold": 2,
+  "arm": "xgb_Hw",
+  "best_iter": 402
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d2_lr0.05",
+  "best_iter": 400
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d2_lr0.1",
+  "best_iter": 189
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d2_lr0.3",
+  "best_iter": 76
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d4_lr0.05",
+  "best_iter": 176
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d4_lr0.1",
+  "best_iter": 76
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d4_lr0.3",
+  "best_iter": 28
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d6_lr0.05",
+  "best_iter": 131
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d6_lr0.1",
+  "best_iter": 68
+ },
+ {
+  "fold": 2,
+  "arm": "xgbgrid_d6_lr0.3",
+  "best_iter": 19
+ },
+ {
+  "fold": 2,
+  "arm": "xgbsmall_H",
+  "best_iter": 33
+ },
+ {
+  "fold": 2,
+  "arm": "xgbsmall_S_e0.15",
+  "best_iter": 58
+ },
+ {
+  "fold": 2,
+  "arm": "xgbsmall_D_a0.50_T1",
+  "best_iter": 94
+ },
+ {
+  "fold": 3,
+  "what": "xgb_teacher",
+  "inner_best_iters": [
+   169,
+   245,
+   172
+  ],
+  "inner_oof_macro_f1_on_student_train": 0.6759549009683533,
+  "tabpfn_inner_oof_macro_f1_on_student_train": 0.6890731458626151
+ },
+ {
+  "fold": 3,
+  "arm": "xgb_H",
+  "best_iter": 317
+ },
+ {
+  "fold": 3,
+  "arm": "xgb_Hw",
+  "best_iter": 541
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d2_lr0.05",
+  "best_iter": 542
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d2_lr0.1",
+  "best_iter": 245
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d2_lr0.3",
+  "best_iter": 71
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d4_lr0.05",
+  "best_iter": 317
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d4_lr0.1",
+  "best_iter": 155
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d4_lr0.3",
+  "best_iter": 28
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d6_lr0.05",
+  "best_iter": 173
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d6_lr0.1",
+  "best_iter": 82
+ },
+ {
+  "fold": 3,
+  "arm": "xgbgrid_d6_lr0.3",
+  "best_iter": 24
+ },
+ {
+  "fold": 3,
+  "arm": "xgbsmall_H",
+  "best_iter": 64
+ },
+ {
+  "fold": 3,
+  "arm": "xgbsmall_S_e0.15",
+  "best_iter": 65
+ },
+ {
+  "fold": 3,
+  "arm": "xgbsmall_D_a0.50_T1",
+  "best_iter": 92
+ },
+ {
+  "fold": 4,
+  "what": "xgb_teacher",
+  "inner_best_iters": [
+   164,
+   225,
+   207
+  ],
+  "inner_oof_macro_f1_on_student_train": 0.6686461219235608,
+  "tabpfn_inner_oof_macro_f1_on_student_train": 0.7012806135550296
+ },
+ {
+  "fold": 4,
+  "arm": "xgb_H",
+  "best_iter": 264
+ },
+ {
+  "fold": 4,
+  "arm": "xgb_Hw",
+  "best_iter": 479
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d2_lr0.05",
+  "best_iter": 662
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d2_lr0.1",
+  "best_iter": 222
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d2_lr0.3",
+  "best_iter": 56
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d4_lr0.05",
+  "best_iter": 264
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d4_lr0.1",
+  "best_iter": 127
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d4_lr0.3",
+  "best_iter": 32
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d6_lr0.05",
+  "best_iter": 154
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d6_lr0.1",
+  "best_iter": 79
+ },
+ {
+  "fold": 4,
+  "arm": "xgbgrid_d6_lr0.3",
+  "best_iter": 18
+ },
+ {
+  "fold": 4,
+  "arm": "xgbsmall_H",
+  "best_iter": 59
+ },
+ {
+  "fold": 4,
+  "arm": "xgbsmall_S_e0.15",
+  "best_iter": 70
+ },
+ {
+  "fold": 4,
+  "arm": "xgbsmall_D_a0.50_T1",
+  "best_iter": 101
+ },
+ {
+  "fold": 5,
+  "what": "xgb_teacher",
+  "inner_best_iters": [
+   143,
+   138,
+   135
+  ],
+  "inner_oof_macro_f1_on_student_train": 0.6734239877833141,
+  "tabpfn_inner_oof_macro_f1_on_student_train": 0.6895806872325564
+ },
+ {
+  "fold": 5,
+  "arm": "xgb_H",
+  "best_iter": 150
+ },
+ {
+  "fold": 5,
+  "arm": "xgb_Hw",
+  "best_iter": 290
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d2_lr0.05",
+  "best_iter": 289
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d2_lr0.1",
+  "best_iter": 140
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d2_lr0.3",
+  "best_iter": 43
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d4_lr0.05",
+  "best_iter": 150
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d4_lr0.1",
+  "best_iter": 65
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d4_lr0.3",
+  "best_iter": 21
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d6_lr0.05",
+  "best_iter": 95
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d6_lr0.1",
+  "best_iter": 53
+ },
+ {
+  "fold": 5,
+  "arm": "xgbgrid_d6_lr0.3",
+  "best_iter": 14
+ },
+ {
+  "fold": 5,
+  "arm": "xgbsmall_H",
+  "best_iter": 24
+ },
+ {
+  "fold": 5,
+  "arm": "xgbsmall_S_e0.15",
+  "best_iter": 60
+ },
+ {
+  "fold": 5,
+  "arm": "xgbsmall_D_a0.50_T1",
+  "best_iter": 52
+ }
+]

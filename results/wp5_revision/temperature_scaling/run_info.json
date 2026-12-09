@@ -1,0 +1,46 @@
+{
+  "note": "post hoc temperature scaling; protocol 09_SICAKLIK_OLCEKLEME_PROTOKOLU.md",
+  "checks": {
+    "val_macro_f1_vs_meta_max_abs": 1.1102230246251565e-16,
+    "fast_vs_wp4_max_abs": 9.85878045867139e-14,
+    "macro_f1_change_max_abs": 0.0,
+    "raw_contrast_vs_wp3_stored_max_abs": 3.552713678800501e-15,
+    "n_tau_at_bound": 0,
+    "n_val_nll_increased": 0
+  },
+  "tau_bounds": [
+    0.05,
+    20.0
+  ],
+  "bootstrap": {
+    "B": 2000,
+    "seed": "2026 + partition seed"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1"
+  },
+  "protocol_sha256": "2658510d51c0c183d900530dcbf7890558d2f57b7fa425e95913900a829bc131",
+  "script_sha256": "dabbcc0d54b1e39aba5c93817cabb24e8ec786deee635db3fbda0ed0271621a7",
+  "inputs_sha256": {
+    "results/wp5_revision/ptbxl_quota5000/seed42_mlp.npz": "c04491c494106eefb164a9aea58cc673344f0ee353afe95c6926ccc6ce9f288b",
+    "results/wp5_revision/ptbxl_quota5000/seed43_mlp.npz": "56739a3e22f61a308437760ad15e3c1877b2432c17e6c534333148d2913fe237",
+    "results/wp5_revision/ptbxl_quota5000/seed44_mlp.npz": "e1f8c7a55c7576a8ae4ccb97a43d7743c22b047c27652c2a7aa4922b5a811b29",
+    "results/wp5_revision/ptbxl_quota5000/seed45_mlp.npz": "377a6e6c9862befa36daff6646bf10887df80d4b854d51df40e2125eb208d174",
+    "results/wp5_revision/ptbxl_quota5000/seed46_mlp.npz": "4f96c119359830e4aa8e7dea7b39207c0839aa840b2fe82672411fa039d35272",
+    "results/wp5_revision/ptbxl_natural5000/seed42_mlp.npz": "6ee2dc9a2f844500e196916abdf4099725ac68234be20a9a328396cfb5e0175b",
+    "results/wp5_revision/ptbxl_natural5000/seed43_mlp.npz": "d95a150b1e91a33e49341c9408373d62932c8fd50e5d03717a5b0748f1cad6e1",
+    "results/wp5_revision/ptbxl_natural5000/seed44_mlp.npz": "d1ab1cda1798d38907fabc6f68cee7a5a1e68ea0e53624a53c6980efb0c1065c",
+    "results/wp5_revision/ptbxl_natural5000/seed45_mlp.npz": "b0bdc19dd1422b5b3e20e6f00a3d2587c17185605af95b819c16f7e52de61d19",
+    "results/wp5_revision/ptbxl_natural5000/seed46_mlp.npz": "8cdd95f97d3dc15d7f22a255367c493a285eac4e36510d8b203458d1a7747066",
+    "results/wp5_revision/ptbxl_natural15160/seed42_mlp.npz": "3945e36bc897bacdee1b405272c5edd408d162b95d54ed539f0d310f9650b057",
+    "results/wp5_revision/chapman_quota5000/seed42_mlp.npz": "eb5a7c92486d88d12c8a20cc96a71a7d7637bb1140566dd8b69ad28b0d83b745",
+    "results/wp5_revision/chapman_quota5000/seed43_mlp.npz": "939687908f3e1eee47b10d1fdbe016acc683ed99ab3fa984e15fdfb13a6cbfcb",
+    "results/wp5_revision/chapman_quota5000/seed44_mlp.npz": "18c826ada47ee6aa13dcb8b163a135a4e0aee6c9a1ad683e8a6094b346f1c1df",
+    "results/wp5_revision/chapman_quota5000/seed45_mlp.npz": "0513e63dcc2c26b0b2fb6b194f540f9e8b9157e387a863c0d642883b7be6a680",
+    "results/wp5_revision/chapman_quota5000/seed46_mlp.npz": "bdf5ecdc45e8629339238cf864f6abea4bd1632385fbcc32e56cde2dfc95ebac",
+    "results/wp5_revision/chapman_natural/seed42_mlp.npz": "44a0a5e6cbbedcbff2faf04481afdfd050ddf50080a3ec99d7d6d13603078faf"
+  }
+}

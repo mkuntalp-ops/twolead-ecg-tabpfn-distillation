@@ -1,0 +1,97 @@
+{
+  "cohort": "chapman_natural",
+  "seeds": [
+    42
+  ],
+  "wp3_params": {
+    "objective": "multi:softprob",
+    "num_class": 5,
+    "n_estimators": 2000,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "eval_metric": "mlogloss",
+    "early_stopping_rounds": 50,
+    "n_jobs": 8
+  },
+  "grid": [
+    [
+      2,
+      0.05
+    ],
+    [
+      2,
+      0.1
+    ],
+    [
+      2,
+      0.3
+    ],
+    [
+      4,
+      0.05
+    ],
+    [
+      4,
+      0.1
+    ],
+    [
+      4,
+      0.3
+    ],
+    [
+      6,
+      0.05
+    ],
+    [
+      6,
+      0.1
+    ],
+    [
+      6,
+      0.3
+    ]
+  ],
+  "size_matched": {
+    "objective": "multi:softprob",
+    "num_class": 5,
+    "n_estimators": 135,
+    "learning_rate": 0.3,
+    "max_depth": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "eval_metric": "mlogloss",
+    "early_stopping_rounds": 50,
+    "n_jobs": 8
+  },
+  "lr_C": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "rf_leaf": [
+    1,
+    5,
+    20
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "script_sha256": {
+    "wp5_mlp.py": "3f064c87949c30d1f4850b50caac0f960342ed1c9f908da9026229158f10ac93",
+    "wp5_common.py": "e89b3f6b2e34d708559cacf4dacd3587e9b6e8f1106e02c0dfb04f8779a3290b",
+    "wp5_analyze.py": "91d60ff7b77f1f99e3528c3fc3826c071cec930217d9a77938e953dbb0ec1a38",
+    "wp5_torch.py": "a55656d4dd6df7712a3c5b048c7a3f0b0adfac565e2d00c7520d758d70103882",
+    "wp5_mlp_tuned.py": "32106bc424e417d2dd04793e5b67f3f23ff4fffef841b9931d76895b9cd944e2",
+    "wp5_xgb.py": "ddb6aea070b919ec0d9a3aa1b15bc2d5d863dbd675f4434d9080de91f4c11de0",
+    "wp5_precheck.py": "8579e7e4a74351c3f10da448068f6ae339bfedad8b0ce811e8a8e998706e2534"
+  }
+}

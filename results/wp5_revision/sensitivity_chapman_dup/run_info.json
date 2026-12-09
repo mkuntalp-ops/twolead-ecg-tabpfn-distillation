@@ -1,0 +1,15 @@
+{
+  "note": "post hoc sensitivity analysis, not in the frozen protocol",
+  "reproduces_wp5_all_scope_max_abs_diff": {
+    "d_macro_F1": 2.220446049250313e-16,
+    "lo": 2.220446049250313e-16,
+    "hi": 4.440892098500626e-16
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1"
+  },
+  "script_sha256": "0a10486d7e16f222877cc7cd8b4ab4129dfd7a9139f60ed76031dc497fb4c2c8",
+  "wp5_analyze_sha256": "91d60ff7b77f1f99e3528c3fc3826c071cec930217d9a77938e953dbb0ec1a38"
+}

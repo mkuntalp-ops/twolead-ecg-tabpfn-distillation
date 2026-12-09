@@ -1,0 +1,21 @@
+check,n_matlab,n_python,n_matched,max_abs_diff,median_abs_diff,n_agree,n_compared,note
+"model macro_F1",612,612,612,0,0,NaN,NaN,
+"model macro_AUROC",612,612,612,4.2632564145606e-14,0,NaN,NaN,
+"model NLL",612,612,612,1.66533453693773e-15,2.22044604925031e-16,NaN,NaN,
+"model Brier",612,612,612,8.88178419700125e-16,1.66533453693773e-16,NaN,NaN,
+"model ECE_top_label_15bin",612,612,612,7.105427357601e-15,0,NaN,NaN,
+"contrast point estimate (pp)",340,340,340,1.37667655053519e-14,3.99680288865056e-15,NaN,NaN,
+"bootstrap lower bound (pp)",340,340,340,0.147174331969519,0.0294234045060326,NaN,NaN,different RNG: Monte Carlo error expected
+"bootstrap upper bound (pp)",340,340,340,0.183817988702613,0.0253511461895733,NaN,NaN,different RNG: Monte Carlo error expected
+"CI excludes zero (same decision)",340,340,340,NaN,NaN,334,340,ptbxl_quota5000/42/tmlp_r2/D_tuned - S_tuned; ptbxl_quota5000/46/mlp/Dxgb_tuned - EMxgb_tuned; ptbxl_natural5000/43/tmlp_r2/D_tuned - EM_tuned; chapman_quota5000/42/mlp/D_tuned - H; chapman_quota5000/44/mlp/D_tuned - Hw; chapman_quota5000/45/tmlp_r2/D_tuned - H
+"summary mean (pp)",100,100,100,9.32587340685131e-15,1.99840144432528e-15,NaN,NaN,
+"summary sd (pp)",100,100,100,8.40993941153556e-15,2.4980018054066e-15,NaN,NaN,single-partition cohorts have no sd
+"summary n_pos",100,100,100,NaN,NaN,100,100,
+"summary n_ci_above0",100,100,100,NaN,NaN,94,100,
+"summary n_ci_below0",100,100,100,NaN,NaN,100,100,
+"selected arm / tau (same)",1785,1785,1785,NaN,NaN,1785,1785,
+"teacher inner OOF F1, XGBoost",85,85,85,0,0,NaN,NaN,
+"teacher inner OOF F1, TabPFN",85,85,85,0,0,NaN,NaN,
+"E3 r-averaged contrast point (pp)",51,51,51,7.54951656745106e-15,2.66453525910038e-15,NaN,NaN,
+"E3 r-averaged bootstrap bounds (pp)",51,51,51,0.057479577808121,0.0133672673184719,NaN,NaN,different RNG: Monte Carlo error expected
+"E3 r-averaged CI excludes zero (same decision)",51,51,51,NaN,NaN,50,51,

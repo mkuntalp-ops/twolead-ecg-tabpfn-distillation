@@ -1,0 +1,23 @@
+check,n_units,n_pass,max_value
+all uid found in feature CSV,17,17,15160
+duplicate feature vectors within cohort (groups),17,17,7
+every record in outer test exactly once,17,17,15160
+fold vector equals test indices,85,85,3032
+group equals CSV patient_id,17,17,15160
+indices in range and unique within subset,85,85,15160
+max class-share deviation of train/val/test vs cohort (pp),85,85,0.11
+patient overlap (train+val)-test,85,85,0
+patient overlap train-val,85,85,0
+record order equals CSV order (1 = yes; informational),12,12,1
+record overlap train/val/test,85,85,0
+record set equals cohort definition,12,12,15160
+records per patient > 1 (count of patients),17,17,0
+same records as previous seed,12,12,5000
+stratified subset: n and max class-share diff vs parent (pp),5,5,0.00897097625329746
+teacher/val array rows match subset sizes,85,85,197
+test rows with an exact feature duplicate in train+val,85,58,5
+train+val+test cover cohort,85,85,15160
+uid identical across stored files,17,17,7
+uid unique,17,17,15160
+y equals CSV label,17,17,15160
+y identical across stored files,17,17,7

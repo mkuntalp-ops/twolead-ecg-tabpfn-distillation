@@ -1,0 +1,31 @@
+{
+  "note": "post hoc sensitivity analysis, not pre-specified",
+  "records_excluded": {
+    "chapman_quota5000": 10,
+    "chapman_natural": 14
+  },
+  "reproduces_frozen_wp3_all_scope_max_abs_diff": {
+    "per_seed_d_macro_F1": 1.1102230246251565e-16,
+    "per_seed_d_macro_F1_lo": 2.220446049250313e-16,
+    "per_seed_d_macro_F1_hi": 2.220446049250313e-16,
+    "per_seed_d_macro_AUROC": 2.220446049250313e-16,
+    "per_seed_d_NLL": 9.71445146547012e-17,
+    "per_seed_d_ECE_top_label_15bin": 1.7763568394002505e-15,
+    "pooled_d_macro_F1": 1.1102230246251565e-16,
+    "pooled_d_macro_F1_lo": 2.220446049250313e-16,
+    "pooled_d_macro_F1_hi": 2.220446049250313e-16,
+    "pooled_p_macro_F1": 1.1102230246251565e-16,
+    "pooled_d_NLL": 9.020562075079397e-17,
+    "pooled_d_NLL_lo": 8.673617379884035e-17,
+    "pooled_d_NLL_hi": 9.020562075079397e-17,
+    "pooled_p_NLL": 1.0842021724855044e-19,
+    "pooled_d_ECE_top_label_15bin": 1.7763568394002505e-15,
+    "pooled_d_ECE_top_label_15bin_lo": 1.7763568394002505e-15,
+    "pooled_d_ECE_top_label_15bin_hi": 1.7763568394002505e-15,
+    "pooled_p_ECE_top_label_15bin": 6.938893903907228e-18,
+    "pooled_p_macro_F1_holm_primary": 6.938893903907228e-18
+  },
+  "script_sha256": "bf92c4bf80e5a7972bbc7a6719798dd0a67ca587345d20ed7a5734ee41526003",
+  "wp3_analyze_sha256": "a1261fb7b07ddd1cc22fb4e36530bf5ea2e2c9f96fb1f329b39423e2add63375",
+  "wp3_pooled_sha256": "e854cc733580e2de93b8f7d2b1609aa490bd7b972894edbb206413fea0cd7e8d"
+}

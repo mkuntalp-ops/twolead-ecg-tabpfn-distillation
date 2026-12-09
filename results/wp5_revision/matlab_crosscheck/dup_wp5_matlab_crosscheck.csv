@@ -1,0 +1,21 @@
+check,n_matlab,n_python,n_matched,max_abs_diff,median_abs_diff,n_agree,n_compared,note
+model macro_F1,216,216,216,0,0,NaN,NaN,
+model macro_AUROC,216,216,216,2.8421709430404e-14,0,NaN,NaN,
+model NLL,216,216,216,1.4432899320127e-15,2.22044604925031e-16,NaN,NaN,
+model Brier,216,216,216,8.88178419700125e-16,1.66533453693773e-16,NaN,NaN,
+model ECE_top_label_15bin,216,216,216,3.5527136788005e-15,0,NaN,NaN,
+contrast point estimate (pp),120,120,120,1.33226762955019e-14,3.5527136788005e-15,NaN,NaN,
+bootstrap lower bound (pp),120,120,120,0.0968323628988998,0.0261056929201542,NaN,NaN,different RNG: Monte Carlo error expected
+bootstrap upper bound (pp),120,120,120,0.0896332905174304,0.0256405165926151,NaN,NaN,different RNG: Monte Carlo error expected
+CI excludes zero (same decision),120,120,120,NaN,NaN,117,120,chapman_quota5000/42/mlp/D_tuned - EM_tuned; chapman_quota5000/42/mlp/D_tuned - H; chapman_quota5000/42/tmlp_r0/D_tuned - H
+summary mean (pp),40,40,40,7.99360577730113e-15,2.13717932240343e-15,NaN,NaN,
+summary n_pos,40,40,40,NaN,NaN,40,40,
+summary n_ci_above0,40,40,40,NaN,NaN,37,40,
+summary n_ci_below0,40,40,40,NaN,NaN,40,40,
+selected arm / tau (same),630,1785,630,NaN,NaN,630,630,
+records excluded: chapman_quota5000 seed 42,10,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair
+records excluded: chapman_quota5000 seed 43,10,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair
+records excluded: chapman_quota5000 seed 44,10,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair
+records excluded: chapman_quota5000 seed 45,10,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair
+records excluded: chapman_quota5000 seed 46,10,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair
+records excluded: chapman_natural seed 42,14,NaN,NaN,NaN,NaN,NaN,NaN,both members of each within-cohort duplicate pair

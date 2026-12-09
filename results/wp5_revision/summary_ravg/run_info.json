@@ -1,0 +1,10 @@
+{
+  "per_r_vs_wp5_contrasts_max_abs_diff": 2.220446049250313e-16,
+  "bootstrap": "B = 2000, seed 2026 + partition seed (WP3 index vectors)",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1"
+  },
+  "script_sha256": "9059c1dce8eaa1db2839f701c7b1cbde3ecba0c794a4311e1c2091836c352941"
+}

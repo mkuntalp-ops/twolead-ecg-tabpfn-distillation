@@ -1,0 +1,18 @@
+check,n_matlab,n_python,max_abs_diff,median_abs_diff,n_agree,n_compared,note
+records excluded: chapman_quota5000,10,10,NaN,NaN,1,1,
+records excluded: chapman_natural,14,14,NaN,NaN,1,1,
+per-seed d_macro_F1,168,168,1.33226762955019e-14,3.99680288865056e-15,NaN,NaN,
+per-seed d_macro_AUROC,168,168,5.6843418860808e-14,0,NaN,NaN,
+per-seed d_NLL,168,168,1.33226762955019e-15,3.33066907387547e-16,NaN,NaN,
+per-seed d_ECE_top_label_15bin,168,168,3.5527136788005e-15,0,NaN,NaN,
+per-seed d_macro_F1_lo,168,168,0.0931137204427119,0.0215620848304103,NaN,NaN,different RNG
+per-seed d_macro_F1_hi,168,168,0.11796033269287,0.0239162045075612,NaN,NaN,different RNG
+per-seed CI excludes zero (same decision),168,168,NaN,NaN,165,168,
+pooled d_macro_F1,56,56,0,0,NaN,NaN,
+pooled d_NLL,56,56,8.88178419700125e-16,2.63677968348475e-16,NaN,NaN,
+pooled d_ECE_top_label_15bin,56,56,2.88657986402541e-15,0,NaN,NaN,
+pooled d_macro_F1_lo,56,56,0.0293285886740595,0.00753975101621646,NaN,NaN,different RNG
+pooled d_macro_F1_hi,56,56,0.0342169367525478,0.00994361029630197,NaN,NaN,different RNG
+pooled p_macro_F1,56,56,0.02999700029997,0.00309969003099693,NaN,NaN,different RNG
+pooled CI excludes zero (same decision),56,56,NaN,NaN,56,56,
+pooled Holm p < 0.05 (same decision),16,16,NaN,NaN,16,16,

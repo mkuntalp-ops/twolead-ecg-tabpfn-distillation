@@ -1,0 +1,10 @@
+{
+  "note": "summary of stored WP3 outputs; nothing recomputed",
+  "per_partition_mean_vs_pooled_point_max_abs_diff": 3.552713678800501e-15,
+  "inputs_sha256": {
+    "wp3_metrics_per_seed.csv": "a3d6dc7ab4ccaea5e911e0282e15896aa458c68ae4c5c245b040b08aa1fcf8b1",
+    "wp3_contrasts_per_seed.csv": "37efc33a03d7e430675915355b0172d0dc8082f46aa7fdc40e5ff380049fcf69",
+    "wp3_contrasts_pooled.csv": "988908d8cbd26cf32f46d9428955ccb53697a11c59c17c71a4dcf9158afb0d95"
+  },
+  "script_sha256": "c77e584be19320c800b545ed61f97b8a94fb6b7e39fafc15d136c53919d03e15"
+}
